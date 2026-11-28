@@ -1,42 +1,43 @@
 {
- "updated": "2026-11-28T18:27+01:00",
- "fresh": "2026-11-28T18:27+01:00",
+ "updated": "2026-11-29T00:48+01:00",
+ "fresh": "2026-11-29T00:48+01:00",
  "sources": [
   {
    "name": "Toppreise",
-   "ok": true,
-   "count": 1300,
-   "at": "2026-11-28T18:27+01:00"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-11-28T18:27+01:00",
+   "kept": 1288
   },
   {
    "name": "Migros",
    "ok": true,
    "count": 21,
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "name": "Denner",
    "ok": true,
    "count": 4,
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "name": "Aldi",
    "ok": true,
    "count": 1,
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "name": "Lidl",
    "ok": true,
    "count": 1,
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "name": "Aktionis",
    "ok": true,
    "count": 15,
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "name": "Müller",
@@ -68,7 +69,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Amazon.de",
@@ -117,7 +118,7 @@
    "where": "online",
    "valid_from": "2026-11-02",
    "valid_until": "2026-11-29",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Migros",
@@ -136,7 +137,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Brack",
@@ -170,7 +171,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Amazon.de",
@@ -218,7 +219,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Amazon.de",
@@ -342,7 +343,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Galaxus",
@@ -541,7 +542,7 @@
    "where": "online",
    "valid_from": "2026-11-02",
    "valid_until": "2026-11-29",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "orderflow.ch",
@@ -605,7 +606,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Brack",
@@ -653,21 +654,6 @@
    "at": "2026-11-28T18:27+01:00"
   },
   {
-   "store": "Interdiscount",
-   "name": "Pingo Öko Windeln, Grösse 2 (3-6 kg), 168 Stück",
-   "price": 33.95,
-   "count": 168,
-   "size": "2",
-   "line": "Windeln",
-   "ppd": 0.2494,
-   "url": "https://www.interdiscount.ch/de/product/pingo-oeko-jumbo-mini-gr-2-168-stueck-0014365404",
-   "promo": null,
-   "shipping": 7.95,
-   "source": "Toppreise",
-   "brand": "Pingo",
-   "at": "2026-11-28T18:27+01:00"
-  },
-  {
    "store": "Migros",
    "name": "Pampers Premium Protection · Windeln · Gr.3,6-10kg 48 Stk",
    "price": 11.97,
@@ -684,6 +670,21 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
+   "at": "2026-11-29T00:48+01:00"
+  },
+  {
+   "store": "Interdiscount",
+   "name": "Pingo Öko Windeln, Grösse 2 (3-6 kg), 168 Stück",
+   "price": 33.95,
+   "count": 168,
+   "size": "2",
+   "line": "Windeln",
+   "ppd": 0.2494,
+   "url": "https://www.interdiscount.ch/de/product/pingo-oeko-jumbo-mini-gr-2-168-stueck-0014365404",
+   "promo": null,
+   "shipping": 7.95,
+   "source": "Toppreise",
+   "brand": "Pingo",
    "at": "2026-11-28T18:27+01:00"
   },
   {
@@ -733,7 +734,7 @@
    "where": "online",
    "valid_from": "2026-11-02",
    "valid_until": "2026-11-29",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -781,7 +782,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Brack",
@@ -1025,7 +1026,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "orderflow.ch",
@@ -1434,7 +1435,7 @@
    "where": "online",
    "valid_from": "2026-11-02",
    "valid_until": "2026-11-29",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "so-it.ch",
@@ -1468,7 +1469,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "newstore.ch",
@@ -1741,7 +1742,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Brack",
@@ -2029,21 +2030,6 @@
    "at": "2026-11-28T18:27+01:00"
   },
   {
-   "store": "Interdiscount",
-   "name": "Pampers Baby-Dry Night Pants, Grösse 4 (9-14 kg), 180 Stück",
-   "price": 53.95,
-   "count": 180,
-   "size": "4",
-   "line": "Baby-Dry Pants",
-   "ppd": 0.2997,
-   "url": "https://www.interdiscount.ch/de/product/pampers-baby-dry-maxi-gr-4-180-stueck-0013775477",
-   "promo": null,
-   "shipping": 0.0,
-   "source": "Toppreise",
-   "brand": "Pampers",
-   "at": "2026-11-28T18:27+01:00"
-  },
-  {
    "store": "OTTO'S",
    "name": "Pampers Premium Protection Pants Grösse 4 Monatsbox 168 Pants",
    "price": 50.35,
@@ -2060,6 +2046,21 @@
    "where": "online",
    "valid_from": "2026-11-02",
    "valid_until": "2026-11-29",
+   "at": "2026-11-29T00:48+01:00"
+  },
+  {
+   "store": "Interdiscount",
+   "name": "Pampers Baby-Dry Night Pants, Grösse 4 (9-14 kg), 180 Stück",
+   "price": 53.95,
+   "count": 180,
+   "size": "4",
+   "line": "Baby-Dry Pants",
+   "ppd": 0.2997,
+   "url": "https://www.interdiscount.ch/de/product/pampers-baby-dry-maxi-gr-4-180-stueck-0013775477",
+   "promo": null,
+   "shipping": 0.0,
+   "source": "Toppreise",
+   "brand": "Pampers",
    "at": "2026-11-28T18:27+01:00"
   },
   {
@@ -2304,7 +2305,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Migros",
@@ -2323,7 +2324,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "avento.shop",
@@ -2942,7 +2943,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Buchmann",
@@ -3681,7 +3682,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -4180,7 +4181,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Migros",
@@ -4199,7 +4200,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Interdiscount",
@@ -4368,7 +4369,7 @@
    "where": "online",
    "valid_from": "2026-11-07",
    "valid_until": "2026-11-29",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -4762,7 +4763,7 @@
    "where": "online",
    "valid_from": "2026-11-02",
    "valid_until": "2026-11-29",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "timia.ch",
@@ -5336,7 +5337,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "4mybaby AG",
@@ -5352,6 +5353,25 @@
    "source": "Toppreise",
    "brand": "Pingo",
    "at": "2026-11-28T18:27+01:00"
+  },
+  {
+   "store": "OTTO'S",
+   "name": "Pampers Premium Protection Grösse 6 Monatsbox 144 Windeln",
+   "price": 53.95,
+   "count": 144,
+   "size": "6",
+   "line": "Premium Protection",
+   "ppd": 0.3747,
+   "url": "https://www.aktionis.ch/deals/pampers-premium-protection-grosse-6-monatsbox-144-windeln-61",
+   "promo": "statt CHF 59.95 · 10%",
+   "shipping": null,
+   "source": "Aktionis",
+   "brand": "Pampers",
+   "min_packs": 1,
+   "where": "online",
+   "valid_from": "2026-11-04",
+   "valid_until": "2026-11-29",
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Interdiscount",
@@ -5381,25 +5401,6 @@
    "shipping": 0.0,
    "source": "Toppreise",
    "brand": "Pampers",
-   "at": "2026-11-28T18:27+01:00"
-  },
-  {
-   "store": "OTTO'S",
-   "name": "Pampers Premium Protection Grösse 6 Monatsbox 144 Windeln",
-   "price": 53.95,
-   "count": 144,
-   "size": "6",
-   "line": "Premium Protection",
-   "ppd": 0.3747,
-   "url": "https://www.aktionis.ch/deals/pampers-premium-protection-grosse-6-monatsbox-144-windeln-61",
-   "promo": "statt CHF 59.95 · 10%",
-   "shipping": null,
-   "source": "Aktionis",
-   "brand": "Pampers",
-   "min_packs": 1,
-   "where": "online",
-   "valid_from": "2026-11-04",
-   "valid_until": "2026-11-29",
    "at": "2026-11-28T18:27+01:00"
   },
   {
@@ -5974,7 +5975,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -6788,7 +6789,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Migros",
@@ -6807,7 +6808,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "newstore.ch",
@@ -7306,7 +7307,7 @@
    "where": "online",
    "valid_from": "2026-11-02",
    "valid_until": "2026-11-29",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -7505,7 +7506,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -7958,21 +7959,6 @@
    "at": "2026-11-28T18:27+01:00"
   },
   {
-   "store": "Amazon.de",
-   "name": "Pampers Harmonie Einwegwindeln, Grösse 6 (13+ kg), 144 Stück",
-   "price": 60.7,
-   "count": 144,
-   "size": "6",
-   "line": "Harmonie",
-   "ppd": 0.4215,
-   "url": "https://www.amazon.de/dp/B0BQ3TVMSS/ref=asc_df_B0BQ3TVMSS1697782200000/?tag=toppreisech-21&creative=22662&creativeASIN=B0BQ3TVMSS&linkCode=df0&language=de_DE",
-   "promo": null,
-   "shipping": 0.0,
-   "source": "Toppreise",
-   "brand": "Pampers",
-   "at": "2026-11-28T18:27+01:00"
-  },
-  {
    "store": "OTTO'S",
    "name": "Pampers Premium Protection Grösse 7 Monatsbox 128 Windeln",
    "price": 53.95,
@@ -7989,6 +7975,21 @@
    "where": "online",
    "valid_from": "2026-11-07",
    "valid_until": "2026-11-29",
+   "at": "2026-11-29T00:48+01:00"
+  },
+  {
+   "store": "Amazon.de",
+   "name": "Pampers Harmonie Einwegwindeln, Grösse 6 (13+ kg), 144 Stück",
+   "price": 60.7,
+   "count": 144,
+   "size": "6",
+   "line": "Harmonie",
+   "ppd": 0.4215,
+   "url": "https://www.amazon.de/dp/B0BQ3TVMSS/ref=asc_df_B0BQ3TVMSS1697782200000/?tag=toppreisech-21&creative=22662&creativeASIN=B0BQ3TVMSS&linkCode=df0&language=de_DE",
+   "promo": null,
+   "shipping": 0.0,
+   "source": "Toppreise",
+   "brand": "Pampers",
    "at": "2026-11-28T18:27+01:00"
   },
   {
@@ -8397,21 +8398,6 @@
    "at": "2026-11-28T18:27+01:00"
   },
   {
-   "store": "upstore.ch",
-   "name": "Pingo Pants, Grösse 4 (7-18 kg), 180 Stück",
-   "price": 76.95,
-   "count": 180,
-   "size": "4",
-   "line": "Pants",
-   "ppd": 0.4275,
-   "url": "https://ze0b2w-s0.myshopify.com/products/pingo-pants-oko-monatsbox-2",
-   "promo": null,
-   "shipping": 0.0,
-   "source": "Toppreise",
-   "brand": "Pingo",
-   "at": "2026-11-28T18:27+01:00"
-  },
-  {
    "store": "Migros",
    "name": "Pampers Baby Dry · Windeln · Gr.8,17+kg 28 Stk.",
    "price": 11.97,
@@ -8428,7 +8414,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Migros",
@@ -8447,6 +8433,21 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
+   "at": "2026-11-29T00:48+01:00"
+  },
+  {
+   "store": "upstore.ch",
+   "name": "Pingo Pants, Grösse 4 (7-18 kg), 180 Stück",
+   "price": 76.95,
+   "count": 180,
+   "size": "4",
+   "line": "Pants",
+   "ppd": 0.4275,
+   "url": "https://ze0b2w-s0.myshopify.com/products/pingo-pants-oko-monatsbox-2",
+   "promo": null,
+   "shipping": 0.0,
+   "source": "Toppreise",
+   "brand": "Pingo",
    "at": "2026-11-28T18:27+01:00"
   },
   {
@@ -10026,7 +10027,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -10060,7 +10061,7 @@
    "where": "online",
    "valid_from": "2026-11-02",
    "valid_until": "2026-11-29",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "newstore.ch",
@@ -20067,7 +20068,7 @@
    "valid_from": "2026-11-05",
    "text": "PAMPERS PAMPERS Baby-Dry, Maxi-Pack: CHF 24.99, verfügbar seit 05.11.2026",
    "source": "Aldi",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "hint": true,
@@ -20082,7 +20083,7 @@
    "valid_from": "2026-11-26",
    "text": "PAMPERS Windeln Premium Protection: CHF 28.95, Diverse Sorten Pro 70-124 Stück 1 Stk. = 0.41-0.23",
    "source": "Lidl",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Denner",
@@ -20097,7 +20098,7 @@
    "size": null,
    "line": "Baby-Dry",
    "brand": "Pampers",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Migros",
@@ -20112,7 +20113,7 @@
    "size": null,
    "line": "Andere",
    "brand": "Pampers",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   },
   {
    "store": "Denner",
@@ -20127,7 +20128,7 @@
    "size": null,
    "line": "Baby-Dry Pants",
    "brand": "Pampers",
-   "at": "2026-11-28T18:27+01:00"
+   "at": "2026-11-29T00:48+01:00"
   }
  ]
 }

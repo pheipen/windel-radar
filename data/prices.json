@@ -1,42 +1,45 @@
 {
- "updated": "2026-11-29T06:36+01:00",
- "fresh": "2026-11-29T06:36+01:00",
+ "updated": "2026-11-29T12:36+01:00",
+ "fresh": "2026-11-29T12:36+01:00",
  "sources": [
   {
    "name": "Toppreise",
-   "ok": true,
-   "count": 1296,
-   "at": "2026-11-29T06:36+01:00"
+   "ok": false,
+   "error": "URLError: <urlopen error _ssl.c:1126: The handshake operation timed out>",
+   "at": "2026-11-29T06:36+01:00",
+   "kept": 1285
   },
   {
    "name": "Migros",
    "ok": true,
    "count": 21,
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "name": "Denner",
-   "ok": true,
-   "count": 4,
-   "at": "2026-11-29T06:36+01:00"
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 54] Connection reset by peer>",
+   "at": "2026-11-29T06:36+01:00",
+   "kept": 4
   },
   {
    "name": "Aldi",
    "ok": true,
    "count": 1,
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "name": "Lidl",
    "ok": true,
    "count": 1,
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "name": "Aktionis",
-   "ok": true,
-   "count": 15,
-   "at": "2026-11-29T06:36+01:00"
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out",
+   "at": "2026-11-29T06:36+01:00",
+   "kept": 14
   },
   {
    "name": "Müller",
@@ -136,7 +139,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Brack",
@@ -170,7 +173,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Amazon.de",
@@ -342,7 +345,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Galaxus",
@@ -605,7 +608,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Brack",
@@ -653,21 +656,6 @@
    "at": "2026-11-29T06:36+01:00"
   },
   {
-   "store": "Interdiscount",
-   "name": "Pingo Öko Windeln, Grösse 2 (3-6 kg), 168 Stück",
-   "price": 33.95,
-   "count": 168,
-   "size": "2",
-   "line": "Windeln",
-   "ppd": 0.2494,
-   "url": "https://www.toppreise.ch/preisvergleich/Windeln/PINGO-Oeko-Windeln-Groesse-2-3-6-kg-168-Stueck-p1430101",
-   "promo": null,
-   "shipping": 7.95,
-   "source": "Toppreise",
-   "brand": "Pingo",
-   "at": "2026-11-29T06:36+01:00"
-  },
-  {
    "store": "Migros",
    "name": "Pampers Premium Protection · Windeln · Gr.3,6-10kg 48 Stk",
    "price": 11.97,
@@ -684,6 +672,21 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
+   "at": "2026-11-29T12:36+01:00"
+  },
+  {
+   "store": "Interdiscount",
+   "name": "Pingo Öko Windeln, Grösse 2 (3-6 kg), 168 Stück",
+   "price": 33.95,
+   "count": 168,
+   "size": "2",
+   "line": "Windeln",
+   "ppd": 0.2494,
+   "url": "https://www.toppreise.ch/preisvergleich/Windeln/PINGO-Oeko-Windeln-Groesse-2-3-6-kg-168-Stueck-p1430101",
+   "promo": null,
+   "shipping": 7.95,
+   "source": "Toppreise",
+   "brand": "Pingo",
    "at": "2026-11-29T06:36+01:00"
   },
   {
@@ -1040,7 +1043,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "orderflow.ch",
@@ -1483,7 +1486,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "newstore.ch",
@@ -2304,7 +2307,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Migros",
@@ -2323,7 +2326,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "avento.shop",
@@ -2942,7 +2945,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Buchmann",
@@ -3681,7 +3684,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -4180,7 +4183,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Migros",
@@ -4199,7 +4202,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Interdiscount",
@@ -5321,7 +5324,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "4mybaby AG",
@@ -5944,7 +5947,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -6758,7 +6761,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Migros",
@@ -6777,7 +6780,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "newstore.ch",
@@ -7490,7 +7493,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -8382,21 +8385,6 @@
    "at": "2026-11-29T06:36+01:00"
   },
   {
-   "store": "upstore.ch",
-   "name": "Pingo Pants, Grösse 4 (7-18 kg), 180 Stück",
-   "price": 76.95,
-   "count": 180,
-   "size": "4",
-   "line": "Pants",
-   "ppd": 0.4275,
-   "url": "https://www.toppreise.ch/preisvergleich/Windeln/PINGO-Pants-Groesse-4-7-18-kg-180-Stueck-p1430094",
-   "promo": null,
-   "shipping": 0.0,
-   "source": "Toppreise",
-   "brand": "Pingo",
-   "at": "2026-11-29T06:36+01:00"
-  },
-  {
    "store": "Migros",
    "name": "Pampers Baby Dry · Windeln · Gr.8,17+kg 28 Stk.",
    "price": 11.97,
@@ -8413,7 +8401,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Migros",
@@ -8432,6 +8420,21 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
+   "at": "2026-11-29T12:36+01:00"
+  },
+  {
+   "store": "upstore.ch",
+   "name": "Pingo Pants, Grösse 4 (7-18 kg), 180 Stück",
+   "price": 76.95,
+   "count": 180,
+   "size": "4",
+   "line": "Pants",
+   "ppd": 0.4275,
+   "url": "https://www.toppreise.ch/preisvergleich/Windeln/PINGO-Pants-Groesse-4-7-18-kg-180-Stueck-p1430094",
+   "promo": null,
+   "shipping": 0.0,
+   "source": "Toppreise",
+   "brand": "Pingo",
    "at": "2026-11-29T06:36+01:00"
   },
   {
@@ -10026,7 +10029,7 @@
    "where": "online+filiale",
    "valid_from": "2026-11-26",
    "valid_until": "2026-12-02",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -20022,7 +20025,7 @@
    "valid_from": "2026-11-05",
    "text": "PAMPERS PAMPERS Baby-Dry, Maxi-Pack: CHF 24.99, verfügbar seit 05.11.2026",
    "source": "Aldi",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "hint": true,
@@ -20037,7 +20040,7 @@
    "valid_from": "2026-11-26",
    "text": "PAMPERS Windeln Premium Protection: CHF 28.95, Diverse Sorten Pro 70-124 Stück 1 Stk. = 0.41-0.23",
    "source": "Lidl",
-   "at": "2026-11-29T06:36+01:00"
+   "at": "2026-11-29T12:36+01:00"
   },
   {
    "store": "Denner",

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-09T06:26+01:00",
- "fresh": "2026-12-09T06:26+01:00",
+ "updated": "2026-12-09T18:36+01:00",
+ "fresh": "2026-12-09T18:36+01:00",
  "sources": [
   {
    "name": "Toppreise",
@@ -13,31 +13,31 @@
    "name": "Migros",
    "ok": true,
    "count": 21,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "name": "Denner",
    "ok": true,
    "count": 4,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "name": "Aldi",
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "name": "Lidl",
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "name": "Aktionis",
    "ok": true,
    "count": 13,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "name": "Müller",
@@ -69,7 +69,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Amazon.de",
@@ -118,7 +118,7 @@
    "where": "online",
    "valid_from": "2026-12-02",
    "valid_until": "2026-12-10",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Galaxus",
@@ -166,7 +166,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Galaxus",
@@ -410,7 +410,7 @@
    "where": "online",
    "valid_from": "2026-12-02",
    "valid_until": "2026-12-10",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "orderflow.ch",
@@ -504,7 +504,7 @@
    "where": "online",
    "valid_from": "2026-12-02",
    "valid_until": "2026-12-10",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -537,7 +537,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -1096,7 +1096,7 @@
    "where": "online",
    "valid_from": "2026-12-02",
    "valid_until": "2026-12-10",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Brack",
@@ -1414,7 +1414,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -1613,7 +1613,7 @@
    "where": "online",
    "valid_from": "2026-12-02",
    "valid_until": "2026-12-10",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Interdiscount",
@@ -3177,7 +3177,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "upstore.ch",
@@ -3736,7 +3736,7 @@
    "where": "online",
    "valid_from": "2026-12-02",
    "valid_until": "2026-12-10",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -3830,7 +3830,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Amazon.de",
@@ -4074,7 +4074,7 @@
    "where": "online",
    "valid_from": "2026-12-02",
    "valid_until": "2026-12-10",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "so-it.ch",
@@ -4798,7 +4798,7 @@
    "where": "online",
    "valid_from": "2026-12-02",
    "valid_until": "2026-12-10",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "upstore.ch",
@@ -5177,7 +5177,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "so-it.ch",
@@ -6456,7 +6456,7 @@
    "where": "online",
    "valid_from": "2026-12-02",
    "valid_until": "2026-12-10",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Migros",
@@ -6475,7 +6475,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -6884,7 +6884,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Brack",
@@ -7203,7 +7203,7 @@
    "where": "online",
    "valid_from": "2026-12-02",
    "valid_until": "2026-12-10",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "ohfeliz.ch",
@@ -8212,7 +8212,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "upstore.ch",
@@ -9161,7 +9161,7 @@
    "where": "online",
    "valid_from": "2026-12-02",
    "valid_until": "2026-12-10",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "avento.shop",
@@ -10005,7 +10005,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -11584,7 +11584,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Migros",
@@ -11603,7 +11603,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "benu.ch",
@@ -12687,7 +12687,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "newstore.ch",
@@ -13636,7 +13636,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "timia.ch",
@@ -14060,7 +14060,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Migros",
@@ -14079,7 +14079,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "timia.ch",
@@ -15298,7 +15298,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "newstore.ch",
@@ -15857,7 +15857,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "highdefinition.ch",
@@ -16341,7 +16341,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Migros",
@@ -16360,7 +16360,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "techstudio.ch",
@@ -16664,7 +16664,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -17058,7 +17058,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Migros",
@@ -17077,7 +17077,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Galaxus",
@@ -17651,7 +17651,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "techstudio.ch",
@@ -20308,7 +20308,7 @@
    "size": null,
    "line": "Baby-Dry Pants",
    "brand": "Pampers",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Denner",
@@ -20323,7 +20323,7 @@
    "size": null,
    "line": "Baby-Dry",
    "brand": "Pampers",
-   "at": "2026-12-09T06:26+01:00"
+   "at": "2026-12-09T18:36+01:00"
   }
  ]
 }

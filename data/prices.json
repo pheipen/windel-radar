@@ -1,42 +1,43 @@
 {
- "updated": "2026-12-08T21:25+01:00",
- "fresh": "2026-12-08T21:25+01:00",
+ "updated": "2026-12-09T06:26+01:00",
+ "fresh": "2026-12-09T06:26+01:00",
  "sources": [
   {
    "name": "Toppreise",
-   "ok": true,
-   "count": 1305,
-   "at": "2026-12-08T21:25+01:00"
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out",
+   "at": "2026-12-08T21:25+01:00",
+   "kept": 1304
   },
   {
    "name": "Migros",
    "ok": true,
    "count": 21,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "name": "Denner",
    "ok": true,
    "count": 4,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "name": "Aldi",
    "ok": true,
    "count": 0,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "name": "Lidl",
    "ok": true,
    "count": 0,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "name": "Aktionis",
    "ok": true,
    "count": 13,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "name": "Müller",
@@ -68,7 +69,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Amazon.de",
@@ -116,8 +117,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-09",
-   "at": "2026-12-08T21:25+01:00"
+   "valid_until": "2026-12-10",
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Galaxus",
@@ -165,7 +166,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Galaxus",
@@ -408,8 +409,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-09",
-   "at": "2026-12-08T21:25+01:00"
+   "valid_until": "2026-12-10",
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "orderflow.ch",
@@ -502,8 +503,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-09",
-   "at": "2026-12-08T21:25+01:00"
+   "valid_until": "2026-12-10",
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -536,7 +537,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -1094,8 +1095,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-09",
-   "at": "2026-12-08T21:25+01:00"
+   "valid_until": "2026-12-10",
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Brack",
@@ -1413,7 +1414,7 @@
    "where": "filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -1596,21 +1597,6 @@
    "at": "2026-12-08T21:25+01:00"
   },
   {
-   "store": "Interdiscount",
-   "name": "Pampers Baby-Dry Night Pants, Grösse 4 (9-14 kg), 180 Stück",
-   "price": 53.95,
-   "count": 180,
-   "size": "4",
-   "line": "Baby-Dry Pants",
-   "ppd": 0.2997,
-   "url": "https://www.interdiscount.ch/de/product/pampers-baby-dry-maxi-gr-4-180-stueck-0013775477",
-   "promo": null,
-   "shipping": 0.0,
-   "source": "Toppreise",
-   "brand": "Pampers",
-   "at": "2026-12-08T21:25+01:00"
-  },
-  {
    "store": "OTTO'S",
    "name": "Pampers Premium Protection Pants Grösse 4 Monatsbox 168 Pants",
    "price": 50.35,
@@ -1626,7 +1612,22 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-09",
+   "valid_until": "2026-12-10",
+   "at": "2026-12-09T06:26+01:00"
+  },
+  {
+   "store": "Interdiscount",
+   "name": "Pampers Baby-Dry Night Pants, Grösse 4 (9-14 kg), 180 Stück",
+   "price": 53.95,
+   "count": 180,
+   "size": "4",
+   "line": "Baby-Dry Pants",
+   "ppd": 0.2997,
+   "url": "https://www.interdiscount.ch/de/product/pampers-baby-dry-maxi-gr-4-180-stueck-0013775477",
+   "promo": null,
+   "shipping": 0.0,
+   "source": "Toppreise",
+   "brand": "Pampers",
    "at": "2026-12-08T21:25+01:00"
   },
   {
@@ -3176,7 +3177,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "upstore.ch",
@@ -3734,8 +3735,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-09",
-   "at": "2026-12-08T21:25+01:00"
+   "valid_until": "2026-12-10",
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -3829,7 +3830,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Amazon.de",
@@ -4072,8 +4073,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-09",
-   "at": "2026-12-08T21:25+01:00"
+   "valid_until": "2026-12-10",
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "so-it.ch",
@@ -4796,8 +4797,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-09",
-   "at": "2026-12-08T21:25+01:00"
+   "valid_until": "2026-12-10",
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "upstore.ch",
@@ -5176,7 +5177,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "so-it.ch",
@@ -6454,8 +6455,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-09",
-   "at": "2026-12-08T21:25+01:00"
+   "valid_until": "2026-12-10",
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Migros",
@@ -6474,7 +6475,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -6883,7 +6884,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Brack",
@@ -7186,21 +7187,6 @@
    "at": "2026-12-08T21:25+01:00"
   },
   {
-   "store": "ohfeliz.ch",
-   "name": "Pampers Harmonie Einwegwindeln, Grösse 3 (6-10 kg), 186 Stück",
-   "price": 72.5,
-   "count": 186,
-   "size": "3",
-   "line": "Harmonie",
-   "ppd": 0.4215,
-   "url": "https://www.ohfeliz.ch/de-CH/pampers/windeln-harmonie-gr3?sai=14517&utm_source=toppreise&utm_medium=cpc&utm_campaign=Preisvergleich",
-   "promo": null,
-   "shipping": 5.9,
-   "source": "Toppreise",
-   "brand": "Pampers",
-   "at": "2026-12-08T21:25+01:00"
-  },
-  {
    "store": "OTTO'S",
    "name": "Pampers Premium Protection Grösse 7 Monatsbox 128 Windeln",
    "price": 53.95,
@@ -7216,7 +7202,22 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-09",
+   "valid_until": "2026-12-10",
+   "at": "2026-12-09T06:26+01:00"
+  },
+  {
+   "store": "ohfeliz.ch",
+   "name": "Pampers Harmonie Einwegwindeln, Grösse 3 (6-10 kg), 186 Stück",
+   "price": 72.5,
+   "count": 186,
+   "size": "3",
+   "line": "Harmonie",
+   "ppd": 0.4215,
+   "url": "https://www.ohfeliz.ch/de-CH/pampers/windeln-harmonie-gr3?sai=14517&utm_source=toppreise&utm_medium=cpc&utm_campaign=Preisvergleich",
+   "promo": null,
+   "shipping": 5.9,
+   "source": "Toppreise",
+   "brand": "Pampers",
    "at": "2026-12-08T21:25+01:00"
   },
   {
@@ -8211,7 +8212,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "upstore.ch",
@@ -9144,21 +9145,6 @@
    "at": "2026-12-08T21:25+01:00"
   },
   {
-   "store": "avento.shop",
-   "name": "Pampers Baby-Dry Night Pants, Grösse 3 (6-11 kg), 160 Stück",
-   "price": 73.7,
-   "count": 160,
-   "size": "3",
-   "line": "Baby-Dry Pants",
-   "ppd": 0.4606,
-   "url": "https://www.avento.shop/pampers-night-pants-of8gv1sk3ud.html",
-   "promo": null,
-   "shipping": 0.0,
-   "source": "Toppreise",
-   "brand": "Pampers",
-   "at": "2026-12-08T21:25+01:00"
-  },
-  {
    "store": "OTTO'S",
    "name": "Pampers Premium Protection Pants Grösse 7 Monatsbox 123 Pants",
    "price": 56.65,
@@ -9174,7 +9160,22 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-09",
+   "valid_until": "2026-12-10",
+   "at": "2026-12-09T06:26+01:00"
+  },
+  {
+   "store": "avento.shop",
+   "name": "Pampers Baby-Dry Night Pants, Grösse 3 (6-11 kg), 160 Stück",
+   "price": 73.7,
+   "count": 160,
+   "size": "3",
+   "line": "Baby-Dry Pants",
+   "ppd": 0.4606,
+   "url": "https://www.avento.shop/pampers-night-pants-of8gv1sk3ud.html",
+   "promo": null,
+   "shipping": 0.0,
+   "source": "Toppreise",
+   "brand": "Pampers",
    "at": "2026-12-08T21:25+01:00"
   },
   {
@@ -10004,7 +10005,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -11583,7 +11584,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Migros",
@@ -11602,7 +11603,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "benu.ch",
@@ -12686,7 +12687,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "newstore.ch",
@@ -13635,7 +13636,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "timia.ch",
@@ -14059,7 +14060,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Migros",
@@ -14078,7 +14079,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "timia.ch",
@@ -15297,7 +15298,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "newstore.ch",
@@ -15856,7 +15857,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "highdefinition.ch",
@@ -16340,7 +16341,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Migros",
@@ -16359,7 +16360,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "techstudio.ch",
@@ -16663,7 +16664,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -17057,7 +17058,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Migros",
@@ -17076,7 +17077,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Galaxus",
@@ -17650,7 +17651,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "techstudio.ch",
@@ -20307,7 +20308,7 @@
    "size": null,
    "line": "Baby-Dry Pants",
    "brand": "Pampers",
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   },
   {
    "store": "Denner",
@@ -20322,7 +20323,7 @@
    "size": null,
    "line": "Baby-Dry",
    "brand": "Pampers",
-   "at": "2026-12-08T21:25+01:00"
+   "at": "2026-12-09T06:26+01:00"
   }
  ]
 }

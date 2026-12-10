@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T18:36+01:00",
- "fresh": "2026-12-09T18:36+01:00",
+ "updated": "2026-12-10T06:31+01:00",
+ "fresh": "2026-12-10T06:31+01:00",
  "sources": [
   {
    "name": "Toppreise",
    "ok": false,
-   "error": "TimeoutError: The read operation timed out",
+   "error": "URLError: <urlopen error [Errno 54] Connection reset by peer>",
    "at": "2026-12-08T21:25+01:00",
    "kept": 1304
   },
@@ -13,31 +13,31 @@
    "name": "Migros",
    "ok": true,
    "count": 21,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "name": "Denner",
    "ok": true,
-   "count": 4,
-   "at": "2026-12-09T18:36+01:00"
+   "count": 0,
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "name": "Aldi",
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "name": "Lidl",
    "ok": true,
    "count": 0,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "name": "Aktionis",
    "ok": true,
-   "count": 13,
-   "at": "2026-12-09T18:36+01:00"
+   "count": 11,
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "name": "Müller",
@@ -53,24 +53,6 @@
   }
  ],
  "items": [
-  {
-   "store": "Denner",
-   "name": "Pampers Baby-Dry Windeln Grösse 3, 6–10 kg, 52 Stück",
-   "price": 9.95,
-   "count": 52,
-   "size": "3",
-   "line": "Baby-Dry",
-   "ppd": 0.1913,
-   "url": "https://www.denner.ch/de/aktionen/pampers-baby-dry-windeln~p1030452?variant=6c2473b2-81e2-4938-adab-e33e187d9494",
-   "promo": "statt CHF 19.90",
-   "shipping": null,
-   "source": "Denner",
-   "brand": "Pampers",
-   "where": "filiale",
-   "valid_from": null,
-   "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
-  },
   {
    "store": "Amazon.de",
    "name": "Pampers Premium Protection Einwegwindeln, Grösse 2 (4-8 kg), 240 Stück",
@@ -117,8 +99,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-10",
-   "at": "2026-12-09T18:36+01:00"
+   "valid_until": "2026-12-11",
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "Galaxus",
@@ -149,24 +131,6 @@
    "source": "Toppreise",
    "brand": "Pampers",
    "at": "2026-12-08T21:25+01:00"
-  },
-  {
-   "store": "Denner",
-   "name": "Pampers Baby-Dry Windeln Grösse 4, 9–14 kg, 45 Stück",
-   "price": 9.95,
-   "count": 45,
-   "size": "4",
-   "line": "Baby-Dry",
-   "ppd": 0.2211,
-   "url": "https://www.denner.ch/de/aktionen/pampers-baby-dry-windeln~p1030453?variant=4fcb576d-50f4-4f56-8805-41266a6e7a0f",
-   "promo": "statt CHF 19.90",
-   "shipping": null,
-   "source": "Denner",
-   "brand": "Pampers",
-   "where": "filiale",
-   "valid_from": null,
-   "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Galaxus",
@@ -409,8 +373,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-10",
-   "at": "2026-12-09T18:36+01:00"
+   "valid_until": "2026-12-11",
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "orderflow.ch",
@@ -503,8 +467,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-10",
-   "at": "2026-12-09T18:36+01:00"
+   "valid_until": "2026-12-11",
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -520,24 +484,6 @@
    "source": "Toppreise",
    "brand": "Pampers",
    "at": "2026-12-08T21:25+01:00"
-  },
-  {
-   "store": "Denner",
-   "name": "Pampers Baby-Dry Windeln Grösse 5, 11–16 kg, 39 Stück",
-   "price": 9.95,
-   "count": 39,
-   "size": "5",
-   "line": "Baby-Dry",
-   "ppd": 0.2551,
-   "url": "https://www.denner.ch/de/aktionen/pampers-baby-dry-windeln~p1030455?variant=0aaba3a6-3eb9-4f3f-939c-7fd9ac4ccf4e",
-   "promo": "statt CHF 19.90",
-   "shipping": null,
-   "source": "Denner",
-   "brand": "Pampers",
-   "where": "filiale",
-   "valid_from": null,
-   "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -1095,8 +1041,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-10",
-   "at": "2026-12-09T18:36+01:00"
+   "valid_until": "2026-12-11",
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "Brack",
@@ -1399,24 +1345,6 @@
    "at": "2026-12-08T21:25+01:00"
   },
   {
-   "store": "Denner",
-   "name": "Pampers Baby-Dry Windeln Extra Large, Grösse 6, 13–18 kg, 34 Stück",
-   "price": 9.95,
-   "count": 34,
-   "size": "6",
-   "line": "Baby-Dry",
-   "ppd": 0.2926,
-   "url": "https://www.denner.ch/de/aktionen/pampers-baby-dry-windeln~p1102117?variant=c71f133a-1bb2-4922-ab3c-f11b28b984dd",
-   "promo": "statt CHF 19.90",
-   "shipping": null,
-   "source": "Denner",
-   "brand": "Pampers",
-   "where": "filiale",
-   "valid_from": null,
-   "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
-  },
-  {
    "store": "mctrade.ch",
    "name": "Pampers Premium Protection Einwegwindeln, Grösse 2 (4-8 kg), 240 Stück",
    "price": 70.5,
@@ -1612,8 +1540,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-10",
-   "at": "2026-12-09T18:36+01:00"
+   "valid_until": "2026-12-11",
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "Interdiscount",
@@ -3177,7 +3105,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "upstore.ch",
@@ -3735,8 +3663,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-10",
-   "at": "2026-12-09T18:36+01:00"
+   "valid_until": "2026-12-11",
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -3830,7 +3758,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "Amazon.de",
@@ -4073,8 +4001,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-10",
-   "at": "2026-12-09T18:36+01:00"
+   "valid_until": "2026-12-11",
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "so-it.ch",
@@ -4797,8 +4725,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-10",
-   "at": "2026-12-09T18:36+01:00"
+   "valid_until": "2026-12-11",
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "upstore.ch",
@@ -5177,7 +5105,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "so-it.ch",
@@ -6455,8 +6383,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-10",
-   "at": "2026-12-09T18:36+01:00"
+   "valid_until": "2026-12-11",
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "Migros",
@@ -6475,7 +6403,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -6884,7 +6812,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "Brack",
@@ -7202,8 +7130,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-10",
-   "at": "2026-12-09T18:36+01:00"
+   "valid_until": "2026-12-11",
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "ohfeliz.ch",
@@ -8212,7 +8140,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "upstore.ch",
@@ -9160,8 +9088,8 @@
    "min_packs": 1,
    "where": "online",
    "valid_from": "2026-12-02",
-   "valid_until": "2026-12-10",
-   "at": "2026-12-09T18:36+01:00"
+   "valid_until": "2026-12-11",
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "avento.shop",
@@ -10005,7 +9933,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -11584,7 +11512,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "Migros",
@@ -11603,7 +11531,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "benu.ch",
@@ -12687,7 +12615,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "newstore.ch",
@@ -13636,7 +13564,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "timia.ch",
@@ -14060,7 +13988,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "Migros",
@@ -14079,7 +14007,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "timia.ch",
@@ -15298,7 +15226,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "newstore.ch",
@@ -15857,7 +15785,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "highdefinition.ch",
@@ -16341,7 +16269,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "Migros",
@@ -16360,7 +16288,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "techstudio.ch",
@@ -16664,7 +16592,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -17058,7 +16986,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "Migros",
@@ -17077,7 +17005,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "Galaxus",
@@ -17651,7 +17579,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-09T18:36+01:00"
+   "at": "2026-12-10T06:31+01:00"
   },
   {
    "store": "techstudio.ch",
@@ -20294,36 +20222,5 @@
    "at": "2026-12-08T21:25+01:00"
   }
  ],
- "hints": [
-  {
-   "store": "Denner",
-   "url": "https://www.aktionis.ch/deals/pampers-baby-dry-pants-53",
-   "where": "filiale",
-   "valid_from": "2026-11-05",
-   "valid_until": "2026-12-09",
-   "source": "Aktionis",
-   "hint": true,
-   "text": "Pampers Baby-Dry Pants",
-   "discount": "50%",
-   "size": null,
-   "line": "Baby-Dry Pants",
-   "brand": "Pampers",
-   "at": "2026-12-09T18:36+01:00"
-  },
-  {
-   "store": "Denner",
-   "url": "https://www.aktionis.ch/deals/pampers-baby-dry-windeln-139",
-   "where": "filiale",
-   "valid_from": "2026-11-05",
-   "valid_until": "2026-12-09",
-   "source": "Aktionis",
-   "hint": true,
-   "text": "Pampers Baby-Dry Windeln",
-   "discount": "50%",
-   "size": null,
-   "line": "Baby-Dry",
-   "brand": "Pampers",
-   "at": "2026-12-09T18:36+01:00"
-  }
- ]
+ "hints": []
 }

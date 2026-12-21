@@ -1,42 +1,43 @@
 {
- "updated": "2026-12-21T12:33+01:00",
- "fresh": "2026-12-21T12:33+01:00",
+ "updated": "2026-12-21T18:23+01:00",
+ "fresh": "2026-12-21T18:23+01:00",
  "sources": [
   {
    "name": "Toppreise",
-   "ok": true,
-   "count": 1352,
-   "at": "2026-12-21T12:33+01:00"
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out",
+   "at": "2026-12-21T12:33+01:00",
+   "kept": 1352
   },
   {
    "name": "Migros",
    "ok": true,
    "count": 21,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "name": "Denner",
    "ok": true,
    "count": 0,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "name": "Aldi",
    "ok": true,
    "count": 1,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "name": "Lidl",
    "ok": true,
    "count": 0,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "name": "Aktionis",
    "ok": true,
    "count": 0,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "name": "Müller",
@@ -3429,7 +3430,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "Interdiscount",
@@ -4092,21 +4093,6 @@
    "at": "2026-12-21T12:33+01:00"
   },
   {
-   "store": "highdefinition.ch",
-   "name": "Pingo Maxi 4 Einwegwindeln, Grösse 4 (7-18 kg), 240 Stück (Monatsbox)",
-   "price": 73.0,
-   "count": 240,
-   "size": "4",
-   "line": "Windeln",
-   "ppd": 0.3563,
-   "url": "https://www.highdefinition.ch/product/Pingo-Windeln-%C3%96kowindeln-Gr%C3%B6sse-4-Maxi/1530637968.html?ref=tp",
-   "promo": null,
-   "shipping": 12.5,
-   "source": "Toppreise",
-   "brand": "Pingo",
-   "at": "2026-12-21T12:33+01:00"
-  },
-  {
    "store": "Migros",
    "name": "Pampers Premium Protection · Windeln · Gr.2,4-8kg 56 Stk",
    "price": 19.95,
@@ -4123,6 +4109,21 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
+   "at": "2026-12-21T18:23+01:00"
+  },
+  {
+   "store": "highdefinition.ch",
+   "name": "Pingo Maxi 4 Einwegwindeln, Grösse 4 (7-18 kg), 240 Stück (Monatsbox)",
+   "price": 73.0,
+   "count": 240,
+   "size": "4",
+   "line": "Windeln",
+   "ppd": 0.3563,
+   "url": "https://www.highdefinition.ch/product/Pingo-Windeln-%C3%96kowindeln-Gr%C3%B6sse-4-Maxi/1530637968.html?ref=tp",
+   "promo": null,
+   "shipping": 12.5,
+   "source": "Toppreise",
+   "brand": "Pingo",
    "at": "2026-12-21T12:33+01:00"
   },
   {
@@ -5612,7 +5613,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "avento.shop",
@@ -7191,7 +7192,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -7615,7 +7616,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "Brack",
@@ -9269,7 +9270,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "upstore.ch",
@@ -10982,21 +10983,6 @@
    "at": "2026-12-21T12:33+01:00"
   },
   {
-   "store": "Foletti Computer",
-   "name": "Pingo Midi 3 Einwegwindeln, Grösse 3 (4-9 kg), 44 Stück",
-   "price": 20.9,
-   "count": 44,
-   "size": "3",
-   "line": "Windeln",
-   "ppd": 0.475,
-   "url": "https://superstore.foletti.com/baby-and-children/feeding-diapering-and-nursing/disposable-diapers/pingo-0437-00-disposable-diaper-boy-girl-3-44-pc-s/?vid=toppreise",
-   "promo": null,
-   "shipping": 0.0,
-   "source": "Toppreise",
-   "brand": "Pingo",
-   "at": "2026-12-21T12:33+01:00"
-  },
-  {
    "store": "Migros",
    "name": "Pampers Baby Dry · Pants · Gr.4,9-15kg 42 Stk",
    "price": 19.95,
@@ -11013,6 +10999,21 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
+   "at": "2026-12-21T18:23+01:00"
+  },
+  {
+   "store": "Foletti Computer",
+   "name": "Pingo Midi 3 Einwegwindeln, Grösse 3 (4-9 kg), 44 Stück",
+   "price": 20.9,
+   "count": 44,
+   "size": "3",
+   "line": "Windeln",
+   "ppd": 0.475,
+   "url": "https://superstore.foletti.com/baby-and-children/feeding-diapering-and-nursing/disposable-diapers/pingo-0437-00-disposable-diaper-boy-girl-3-44-pc-s/?vid=toppreise",
+   "promo": null,
+   "shipping": 0.0,
+   "source": "Toppreise",
+   "brand": "Pingo",
    "at": "2026-12-21T12:33+01:00"
   },
   {
@@ -12547,7 +12548,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "Migros",
@@ -12566,7 +12567,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "benu.ch",
@@ -13694,21 +13695,6 @@
    "at": "2026-12-21T12:33+01:00"
   },
   {
-   "store": "techstudio.ch",
-   "name": "Pampers Premium Protection Einwegwindeln, Grösse 3 (6-10 kg), 204 Stück",
-   "price": 110.0,
-   "count": 204,
-   "size": "3",
-   "line": "Premium Protection",
-   "ppd": 0.5392,
-   "url": "https://techstudio.ch/products/pampers-baby-windeln-grsse-3-6-10kg-premium-protection-midi-204-stck-monatsbox-neu-grsse-3-204-stck",
-   "promo": null,
-   "shipping": 0.0,
-   "source": "Toppreise",
-   "brand": "Pampers",
-   "at": "2026-12-21T12:33+01:00"
-  },
-  {
    "store": "Migros",
    "name": "Pampers Baby Dry · Pants · Gr.5,11-17kg 37 Stk.",
    "price": 19.95,
@@ -13725,6 +13711,21 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
+   "at": "2026-12-21T18:23+01:00"
+  },
+  {
+   "store": "techstudio.ch",
+   "name": "Pampers Premium Protection Einwegwindeln, Grösse 3 (6-10 kg), 204 Stück",
+   "price": 110.0,
+   "count": 204,
+   "size": "3",
+   "line": "Premium Protection",
+   "ppd": 0.5392,
+   "url": "https://techstudio.ch/products/pampers-baby-windeln-grsse-3-6-10kg-premium-protection-midi-204-stck-monatsbox-neu-grsse-3-204-stck",
+   "promo": null,
+   "shipping": 0.0,
+   "source": "Toppreise",
+   "brand": "Pampers",
    "at": "2026-12-21T12:33+01:00"
   },
   {
@@ -14674,7 +14675,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -15173,7 +15174,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "Migros",
@@ -15192,7 +15193,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "highdefinition.ch",
@@ -16156,7 +16157,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -16625,7 +16626,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "2qool.ch",
@@ -16944,7 +16945,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "Migros",
@@ -16963,7 +16964,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "techstudio.ch",
@@ -17252,7 +17253,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "Coop City",
@@ -17601,7 +17602,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "Migros",
@@ -17620,7 +17621,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "Galaxus",
@@ -18359,7 +18360,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   },
   {
    "store": "Buchmann",
@@ -20746,7 +20747,7 @@
    "valid_from": "2026-12-21",
    "text": "PAMPERS PAMPERS Baby-Dry, Maxi-Pack: CHF 24.99, verfügbar seit 21.12.2026",
    "source": "Aldi",
-   "at": "2026-12-21T12:33+01:00"
+   "at": "2026-12-21T18:23+01:00"
   }
  ]
 }

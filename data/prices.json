@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T12:33+01:00",
- "fresh": "2026-12-22T12:33+01:00",
+ "updated": "2026-12-22T18:23+01:00",
+ "fresh": "2026-12-22T18:23+01:00",
  "sources": [
   {
    "name": "Toppreise",
@@ -13,32 +13,31 @@
    "name": "Migros",
    "ok": true,
    "count": 21,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "name": "Denner",
    "ok": true,
    "count": 0,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "name": "Aldi",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-21T23:50+01:00",
-   "kept": 1
+   "ok": true,
+   "count": 1,
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "name": "Lidl",
    "ok": true,
    "count": 0,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "name": "Aktionis",
    "ok": true,
    "count": 0,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "name": "Müller",
@@ -3476,7 +3475,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -4170,7 +4169,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "highdefinition.ch",
@@ -5659,7 +5658,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "apo24.ch",
@@ -7223,7 +7222,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -7662,7 +7661,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "Brack",
@@ -9271,7 +9270,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "upstore.ch",
@@ -11015,7 +11014,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -12549,7 +12548,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "Migros",
@@ -12568,7 +12567,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "benu.ch",
@@ -13712,7 +13711,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "techstudio.ch",
@@ -14661,7 +14660,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -15160,7 +15159,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "Migros",
@@ -15179,7 +15178,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "highdefinition.ch",
@@ -16143,7 +16142,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -16612,7 +16611,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "2qool.ch",
@@ -16931,7 +16930,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "Migros",
@@ -16950,7 +16949,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "techstudio.ch",
@@ -17239,7 +17238,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "Coop City",
@@ -17588,7 +17587,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "Migros",
@@ -17607,7 +17606,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "Galaxus",
@@ -18346,7 +18345,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-22T12:33+01:00"
+   "at": "2026-12-22T18:23+01:00"
   },
   {
    "store": "Buchmann",
@@ -20733,7 +20732,7 @@
    "valid_from": "2026-12-21",
    "text": "PAMPERS PAMPERS Baby-Dry, Maxi-Pack: CHF 24.99, verfügbar seit 21.12.2026",
    "source": "Aldi",
-   "at": "2026-12-21T23:50+01:00"
+   "at": "2026-12-22T18:23+01:00"
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-23T06:36+01:00",
- "fresh": "2026-12-23T06:36+01:00",
+ "updated": "2026-12-23T12:24+01:00",
+ "fresh": "2026-12-23T12:24+01:00",
  "sources": [
   {
    "name": "Toppreise",
    "ok": false,
-   "error": "TimeoutError: The read operation timed out",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "at": "2026-12-23T00:23+01:00",
    "kept": 1347
   },
@@ -13,24 +13,25 @@
    "name": "Migros",
    "ok": true,
    "count": 21,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "name": "Denner",
    "ok": true,
    "count": 0,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "name": "Aldi",
-   "ok": true,
-   "count": 1,
-   "at": "2026-12-23T06:36+01:00"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-23T06:36+01:00",
+   "kept": 1
   },
   {
    "name": "Lidl",
    "ok": false,
-   "error": "TimeoutError: [Errno 60] Operation timed out",
+   "error": "TimeoutError: The read operation timed out",
    "at": "2026-12-23T00:23+01:00",
    "kept": 0
   },
@@ -38,18 +39,18 @@
    "name": "Aktionis",
    "ok": true,
    "count": 0,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "name": "Müller",
    "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "URLError: <urlopen error _ssl.c:1126: The handshake operation timed out>",
    "kept": 0
   },
   {
    "name": "Coop",
    "ok": false,
-   "error": "URLError: <urlopen error _ssl.c:1126: The handshake operation timed out>",
+   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1144)>",
    "kept": 0
   }
  ],
@@ -3491,7 +3492,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -4185,7 +4186,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "highdefinition.ch",
@@ -5659,7 +5660,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "apo24.ch",
@@ -7223,7 +7224,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -7662,7 +7663,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "Brack",
@@ -9271,7 +9272,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "upstore.ch",
@@ -11015,7 +11016,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -12564,7 +12565,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "Migros",
@@ -12583,7 +12584,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "benu.ch",
@@ -13712,7 +13713,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "2qool.ch",
@@ -14661,7 +14662,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -15145,7 +15146,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "Migros",
@@ -15164,7 +15165,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "highdefinition.ch",
@@ -16098,7 +16099,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -16567,7 +16568,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "2qool.ch",
@@ -16916,7 +16917,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "Migros",
@@ -16935,7 +16936,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "so-it.ch",
@@ -17194,7 +17195,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "Coop City",
@@ -17558,7 +17559,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "Migros",
@@ -17577,7 +17578,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "Galaxus",
@@ -18271,7 +18272,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-23T06:36+01:00"
+   "at": "2026-12-23T12:24+01:00"
   },
   {
    "store": "kanela.ch",

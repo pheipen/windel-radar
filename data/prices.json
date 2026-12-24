@@ -1,42 +1,46 @@
 {
- "updated": "2026-12-24T15:09+01:00",
+ "updated": "2026-12-24T19:53+01:00",
  "fresh": "2026-12-24T15:09+01:00",
  "sources": [
   {
    "name": "Toppreise",
-   "ok": true,
-   "count": 1290,
-   "at": "2026-12-24T15:09+01:00"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-24T15:09+01:00",
+   "kept": 1290
   },
   {
    "name": "Migros",
-   "ok": true,
-   "count": 21,
-   "at": "2026-12-24T15:09+01:00"
+   "ok": false,
+   "error": "URLError: <urlopen error _ssl.c:1126: The handshake operation timed out>",
+   "at": "2026-12-24T15:09+01:00",
+   "kept": 21
   },
   {
    "name": "Denner",
-   "ok": true,
-   "count": 0,
-   "at": "2026-12-24T15:09+01:00"
+   "ok": false,
+   "error": "URLError: <urlopen error _ssl.c:1126: The handshake operation timed out>",
+   "at": "2026-12-24T15:09+01:00",
+   "kept": 0
   },
   {
    "name": "Aldi",
-   "ok": true,
-   "count": 1,
-   "at": "2026-12-24T15:09+01:00"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-24T15:09+01:00",
+   "kept": 1
   },
   {
    "name": "Lidl",
    "ok": true,
    "count": 0,
-   "at": "2026-12-24T15:09+01:00"
+   "at": "2026-12-24T19:53+01:00"
   },
   {
    "name": "Aktionis",
    "ok": true,
    "count": 0,
-   "at": "2026-12-24T15:09+01:00"
+   "at": "2026-12-24T19:53+01:00"
   },
   {
    "name": "Müller",
@@ -47,7 +51,7 @@
   {
    "name": "Coop",
    "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "URLError: <urlopen error _ssl.c:1126: The handshake operation timed out>",
    "kept": 0
   }
  ],

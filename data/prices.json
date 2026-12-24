@@ -1,42 +1,45 @@
 {
- "updated": "2026-12-24T00:18+01:00",
- "fresh": "2026-12-24T00:18+01:00",
+ "updated": "2026-12-24T06:26+01:00",
+ "fresh": "2026-12-24T06:26+01:00",
  "sources": [
   {
    "name": "Toppreise",
-   "ok": true,
-   "count": 1286,
-   "at": "2026-12-24T00:18+01:00"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-24T00:18+01:00",
+   "kept": 1286
   },
   {
    "name": "Migros",
    "ok": true,
    "count": 21,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "name": "Denner",
    "ok": true,
    "count": 0,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "name": "Aldi",
-   "ok": true,
-   "count": 1,
-   "at": "2026-12-24T00:18+01:00"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-24T00:18+01:00",
+   "kept": 1
   },
   {
    "name": "Lidl",
-   "ok": true,
-   "count": 0,
-   "at": "2026-12-24T00:18+01:00"
+   "ok": false,
+   "error": "URLError: <urlopen error [Errno 60] Operation timed out>",
+   "at": "2026-12-24T00:18+01:00",
+   "kept": 0
   },
   {
    "name": "Aktionis",
    "ok": true,
    "count": 0,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "name": "Müller",
@@ -47,7 +50,7 @@
   {
    "name": "Coop",
    "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "URLError: <urlopen error _ssl.c:1126: The handshake operation timed out>",
    "kept": 0
   }
  ],
@@ -3429,7 +3432,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -4017,21 +4020,6 @@
    "at": "2026-12-24T00:18+01:00"
   },
   {
-   "store": "highdefinition.ch",
-   "name": "Pingo Maxi 4 Einwegwindeln, Grösse 4 (7-18 kg), 240 Stück (Monatsbox)",
-   "price": 73.0,
-   "count": 240,
-   "size": "4",
-   "line": "Windeln",
-   "ppd": 0.3563,
-   "url": "https://www.highdefinition.ch/product/Pingo-Windeln-%C3%96kowindeln-Gr%C3%B6sse-4-Maxi/1530637968.html?ref=tp",
-   "promo": null,
-   "shipping": 12.5,
-   "source": "Toppreise",
-   "brand": "Pingo",
-   "at": "2026-12-24T00:18+01:00"
-  },
-  {
    "store": "Migros",
    "name": "Pampers Premium Protection · Windeln · Gr.2,4-8kg 56 Stk",
    "price": 19.95,
@@ -4048,6 +4036,21 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
+   "at": "2026-12-24T06:26+01:00"
+  },
+  {
+   "store": "highdefinition.ch",
+   "name": "Pingo Maxi 4 Einwegwindeln, Grösse 4 (7-18 kg), 240 Stück (Monatsbox)",
+   "price": 73.0,
+   "count": 240,
+   "size": "4",
+   "line": "Windeln",
+   "ppd": 0.3563,
+   "url": "https://www.highdefinition.ch/product/Pingo-Windeln-%C3%96kowindeln-Gr%C3%B6sse-4-Maxi/1530637968.html?ref=tp",
+   "promo": null,
+   "shipping": 12.5,
+   "source": "Toppreise",
+   "brand": "Pingo",
    "at": "2026-12-24T00:18+01:00"
   },
   {
@@ -5462,7 +5465,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "apo24.ch",
@@ -6966,7 +6969,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -7390,7 +7393,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "Brack",
@@ -8834,7 +8837,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "upstore.ch",
@@ -10473,7 +10476,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -11962,7 +11965,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "Migros",
@@ -11981,7 +11984,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "benu.ch",
@@ -13020,7 +13023,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "avento.shop",
@@ -13939,7 +13942,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -14408,7 +14411,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "Migros",
@@ -14427,7 +14430,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "highdefinition.ch",
@@ -15271,7 +15274,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -15725,7 +15728,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "2qool.ch",
@@ -16073,21 +16076,6 @@
    "at": "2026-12-24T00:18+01:00"
   },
   {
-   "store": "so-it.ch",
-   "name": "Pingo Pants, Grösse 4 (7-18 kg), 30 Stück",
-   "price": 14.95,
-   "count": 30,
-   "size": "4",
-   "line": "Pants",
-   "ppd": 0.665,
-   "url": "https://www.so-it.ch/products/1758935",
-   "promo": null,
-   "shipping": 5.0,
-   "source": "Toppreise",
-   "brand": "Pingo",
-   "at": "2026-12-24T00:18+01:00"
-  },
-  {
    "store": "Migros",
    "name": "Pampers Premium Protection · Windeln · Gr.6,13-18kg 30 Stk.",
    "price": 19.95,
@@ -16104,7 +16092,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "Migros",
@@ -16123,6 +16111,21 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
+   "at": "2026-12-24T06:26+01:00"
+  },
+  {
+   "store": "so-it.ch",
+   "name": "Pingo Pants, Grösse 4 (7-18 kg), 30 Stück",
+   "price": 14.95,
+   "count": 30,
+   "size": "4",
+   "line": "Pants",
+   "ppd": 0.665,
+   "url": "https://www.so-it.ch/products/1758935",
+   "promo": null,
+   "shipping": 5.0,
+   "source": "Toppreise",
+   "brand": "Pingo",
    "at": "2026-12-24T00:18+01:00"
   },
   {
@@ -16367,7 +16370,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "Coop City",
@@ -16731,7 +16734,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "Migros",
@@ -16750,7 +16753,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "Galaxus",
@@ -17429,7 +17432,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2026-12-24T00:18+01:00"
+   "at": "2026-12-24T06:26+01:00"
   },
   {
    "store": "kanela.ch",

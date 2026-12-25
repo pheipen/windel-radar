@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:07+01:00",
+ "updated": "2026-12-25T18:28+01:00",
  "fresh": "2026-12-25T15:07+01:00",
  "sources": [
   {
@@ -11,33 +11,36 @@
   },
   {
    "name": "Migros",
-   "ok": true,
-   "count": 21,
-   "at": "2026-12-25T15:07+01:00"
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out",
+   "at": "2026-12-25T15:07+01:00",
+   "kept": 21
   },
   {
    "name": "Denner",
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T15:07+01:00"
+   "at": "2026-12-25T18:28+01:00"
   },
   {
    "name": "Aldi",
-   "ok": true,
-   "count": 1,
-   "at": "2026-12-25T15:07+01:00"
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "at": "2026-12-25T15:07+01:00",
+   "kept": 1
   },
   {
    "name": "Lidl",
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T15:07+01:00"
+   "at": "2026-12-25T18:28+01:00"
   },
   {
    "name": "Aktionis",
-   "ok": true,
-   "count": 2,
-   "at": "2026-12-25T15:07+01:00"
+   "ok": false,
+   "error": "TimeoutError: The read operation timed out",
+   "at": "2026-12-25T15:07+01:00",
+   "kept": 1
   },
   {
    "name": "Müller",
@@ -48,7 +51,7 @@
   {
    "name": "Coop",
    "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "error": "URLError: <urlopen error _ssl.c:1126: The handshake operation timed out>",
    "kept": 0
   }
  ],
@@ -460,6 +463,21 @@
    "at": "2026-12-25T00:07+01:00"
   },
   {
+   "store": "Interdiscount",
+   "name": "Pingo Öko Windeln, Grösse 2 (3-6 kg), 168 Stück",
+   "price": 33.95,
+   "count": 168,
+   "size": "2",
+   "line": "Windeln",
+   "ppd": 0.2494,
+   "url": "https://www.interdiscount.ch/de/product/pingo-oeko-jumbo-mini-gr-2-168-stueck-0014365404",
+   "promo": null,
+   "shipping": 7.95,
+   "source": "Toppreise",
+   "brand": "Pingo",
+   "at": "2026-12-25T00:07+01:00"
+  },
+  {
    "store": "Migros",
    "name": "Pampers Premium Protection · Windeln · Gr.3,6-10kg 48 Stk",
    "price": 11.97,
@@ -477,21 +495,6 @@
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
    "at": "2026-12-25T15:07+01:00"
-  },
-  {
-   "store": "Interdiscount",
-   "name": "Pingo Öko Windeln, Grösse 2 (3-6 kg), 168 Stück",
-   "price": 33.95,
-   "count": 168,
-   "size": "2",
-   "line": "Windeln",
-   "ppd": 0.2494,
-   "url": "https://www.interdiscount.ch/de/product/pingo-oeko-jumbo-mini-gr-2-168-stueck-0014365404",
-   "promo": null,
-   "shipping": 7.95,
-   "source": "Toppreise",
-   "brand": "Pingo",
-   "at": "2026-12-25T00:07+01:00"
   },
   {
    "store": "Amazon.de",
@@ -3968,6 +3971,36 @@
    "at": "2026-12-25T00:07+01:00"
   },
   {
+   "store": "avento.shop",
+   "name": "Pampers Premium Protection Pants, Grösse 3 (6-11 kg), 192 Stück",
+   "price": 67.6,
+   "count": 192,
+   "size": "3",
+   "line": "Premium Protection Pants",
+   "ppd": 0.3521,
+   "url": "https://www.avento.shop/pampers-premium-protection-pants-jigkcqbf2ho.html",
+   "promo": null,
+   "shipping": 0.0,
+   "source": "Toppreise",
+   "brand": "Pampers",
+   "at": "2026-12-25T00:07+01:00"
+  },
+  {
+   "store": "so-it.ch",
+   "name": "Pingo Large 5 Einwegwindeln, Grösse 5 (12-25 kg), 216 Stück (Monatsbox)",
+   "price": 71.05,
+   "count": 216,
+   "size": "5",
+   "line": "Windeln",
+   "ppd": 0.3521,
+   "url": "https://www.so-it.ch/products/1758957",
+   "promo": null,
+   "shipping": 5.0,
+   "source": "Toppreise",
+   "brand": "Pingo",
+   "at": "2026-12-25T00:07+01:00"
+  },
+  {
    "store": "Migros",
    "name": "Pampers Premium Protection · Windeln · Gr.5, 11-16kg 34 Stk",
    "price": 11.97,
@@ -4004,36 +4037,6 @@
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
    "at": "2026-12-25T15:07+01:00"
-  },
-  {
-   "store": "avento.shop",
-   "name": "Pampers Premium Protection Pants, Grösse 3 (6-11 kg), 192 Stück",
-   "price": 67.6,
-   "count": 192,
-   "size": "3",
-   "line": "Premium Protection Pants",
-   "ppd": 0.3521,
-   "url": "https://www.avento.shop/pampers-premium-protection-pants-jigkcqbf2ho.html",
-   "promo": null,
-   "shipping": 0.0,
-   "source": "Toppreise",
-   "brand": "Pampers",
-   "at": "2026-12-25T00:07+01:00"
-  },
-  {
-   "store": "so-it.ch",
-   "name": "Pingo Large 5 Einwegwindeln, Grösse 5 (12-25 kg), 216 Stück (Monatsbox)",
-   "price": 71.05,
-   "count": 216,
-   "size": "5",
-   "line": "Windeln",
-   "ppd": 0.3521,
-   "url": "https://www.so-it.ch/products/1758957",
-   "promo": null,
-   "shipping": 5.0,
-   "source": "Toppreise",
-   "brand": "Pingo",
-   "at": "2026-12-25T00:07+01:00"
   },
   {
    "store": "Interdiscount",
@@ -8331,6 +8334,21 @@
    "at": "2026-12-25T00:07+01:00"
   },
   {
+   "store": "upstore.ch",
+   "name": "Pingo Pants, Grösse 4 (7-18 kg), 180 Stück",
+   "price": 76.95,
+   "count": 180,
+   "size": "4",
+   "line": "Pants",
+   "ppd": 0.4275,
+   "url": "https://ze0b2w-s0.myshopify.com/products/pingo-pants-oko-monatsbox-2",
+   "promo": null,
+   "shipping": 0.0,
+   "source": "Toppreise",
+   "brand": "Pingo",
+   "at": "2026-12-25T00:07+01:00"
+  },
+  {
    "store": "Migros",
    "name": "Pampers Premium Protection · Windeln · Gr.7,15+kg 28 Stk.",
    "price": 11.97,
@@ -8367,21 +8385,6 @@
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
    "at": "2026-12-25T15:07+01:00"
-  },
-  {
-   "store": "upstore.ch",
-   "name": "Pingo Pants, Grösse 4 (7-18 kg), 180 Stück",
-   "price": 76.95,
-   "count": 180,
-   "size": "4",
-   "line": "Pants",
-   "ppd": 0.4275,
-   "url": "https://ze0b2w-s0.myshopify.com/products/pingo-pants-oko-monatsbox-2",
-   "promo": null,
-   "shipping": 0.0,
-   "source": "Toppreise",
-   "brand": "Pingo",
-   "at": "2026-12-25T00:07+01:00"
   },
   {
    "store": "avento.shop",

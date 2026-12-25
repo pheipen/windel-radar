@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T06:24+01:00",
- "fresh": "2026-12-25T06:24+01:00",
+ "updated": "2026-12-25T15:07+01:00",
+ "fresh": "2026-12-25T15:07+01:00",
  "sources": [
   {
    "name": "Toppreise",
@@ -13,34 +13,31 @@
    "name": "Migros",
    "ok": true,
    "count": 21,
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "name": "Denner",
-   "ok": false,
-   "error": "URLError: <urlopen error [Errno 8] nodename nor servname provided, or not known>",
-   "at": "2026-12-25T00:07+01:00",
-   "kept": 0
+   "ok": true,
+   "count": 0,
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "name": "Aldi",
-   "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden",
-   "at": "2026-12-25T00:07+01:00",
-   "kept": 1
+   "ok": true,
+   "count": 1,
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "name": "Lidl",
    "ok": true,
    "count": 0,
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "name": "Aktionis",
-   "ok": false,
-   "error": "TimeoutError: The read operation timed out",
-   "at": "2026-12-25T00:07+01:00",
-   "kept": 0
+   "ok": true,
+   "count": 2,
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "name": "Müller",
@@ -51,7 +48,7 @@
   {
    "name": "Coop",
    "ok": false,
-   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1144)>",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "kept": 0
   }
  ],
@@ -133,7 +130,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Brack",
@@ -167,7 +164,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Galaxus",
@@ -261,7 +258,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -445,7 +442,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Foletti Computer",
@@ -479,7 +476,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Interdiscount",
@@ -843,7 +840,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "orderflow.ch",
@@ -1237,7 +1234,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Brack",
@@ -2006,7 +2003,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Migros",
@@ -2025,7 +2022,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Brack",
@@ -2659,7 +2656,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Buchmann",
@@ -3593,7 +3590,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -3987,7 +3984,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Migros",
@@ -4006,7 +4003,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "avento.shop",
@@ -5210,7 +5207,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "4mybaby AG",
@@ -5844,7 +5841,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "newstore.ch",
@@ -6523,7 +6520,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Migros",
@@ -6542,7 +6539,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "bohnettrade.ch",
@@ -7461,7 +7458,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "avento.shop",
@@ -8350,7 +8347,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Migros",
@@ -8369,7 +8366,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "upstore.ch",
@@ -9978,7 +9975,7 @@
    "where": "online+filiale",
    "valid_from": "2026-12-25",
    "valid_until": "2026-12-31",
-   "at": "2026-12-25T06:24+01:00"
+   "at": "2026-12-25T15:07+01:00"
   },
   {
    "store": "Buchmann",
@@ -19835,7 +19832,22 @@
    "valid_from": "2026-12-21",
    "text": "PAMPERS PAMPERS Baby-Dry, Maxi-Pack: CHF 24.99, verfügbar seit 21.12.2026",
    "source": "Aldi",
-   "at": "2026-12-25T00:07+01:00"
+   "at": "2026-12-25T15:07+01:00"
+  },
+  {
+   "store": "Migros",
+   "url": "https://www.aktionis.ch/deals/alle-pampers-windeln-115",
+   "where": "filiale",
+   "valid_from": "2026-12-25",
+   "valid_until": "2026-12-31",
+   "source": "Aktionis",
+   "hint": true,
+   "text": "Alle Pampers Windeln: Ab 3 Packungen, (ohne Mehrfachpackungen), z.B. Premium Protection, Gr. 4, 9–14 kg, 39 Stück, 11.97 statt 19.95, 1 Stk = 0.31, Angebot gilt nur vom 25.12. bis 31.12.2026, solange Vorrat.",
+   "discount": "40%",
+   "size": null,
+   "line": "Andere",
+   "brand": "Pampers",
+   "at": "2026-12-25T15:07+01:00"
   }
  ]
 }

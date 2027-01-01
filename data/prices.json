@@ -1,11 +1,11 @@
 {
- "updated": "2027-01-01T00:46+01:00",
- "fresh": "2027-01-01T00:46+01:00",
+ "updated": "2027-01-01T06:36+01:00",
+ "fresh": "2027-01-01T06:36+01:00",
  "sources": [
   {
    "name": "Toppreise",
    "ok": false,
-   "error": "keine Produkte gefunden",
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "at": "2026-12-30T21:47+01:00",
    "kept": 1284
   },
@@ -13,31 +13,31 @@
    "name": "Migros",
    "ok": true,
    "count": 21,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "name": "Denner",
    "ok": true,
    "count": 0,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "name": "Aldi",
    "ok": true,
    "count": 1,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "name": "Lidl",
    "ok": true,
    "count": 0,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "name": "Aktionis",
    "ok": true,
    "count": 0,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "name": "Müller",
@@ -3460,7 +3460,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "Interdiscount",
@@ -4154,7 +4154,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "highdefinition.ch",
@@ -5463,7 +5463,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "apo24.ch",
@@ -6877,7 +6877,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "Interdiscount",
@@ -7271,7 +7271,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "Brack",
@@ -8715,7 +8715,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "mctrade.ch",
@@ -10279,7 +10279,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "notino.ch",
@@ -11843,7 +11843,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "Migros",
@@ -11862,7 +11862,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "benu.ch",
@@ -12856,7 +12856,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "avento.shop",
@@ -13865,7 +13865,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "electronova-luzern.ch",
@@ -14334,7 +14334,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "Migros",
@@ -14353,7 +14353,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "highdefinition.ch",
@@ -15197,7 +15197,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "newstore.ch",
@@ -15696,7 +15696,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "2qool.ch",
@@ -16045,7 +16045,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "Migros",
@@ -16064,7 +16064,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "so-it.ch",
@@ -16353,7 +16353,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "Coop City",
@@ -16642,7 +16642,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "Migros",
@@ -16661,7 +16661,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "puravita.ch",
@@ -17325,7 +17325,7 @@
    "where": "online+filiale",
    "valid_from": null,
    "valid_until": null,
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   },
   {
    "store": "kanela.ch",
@@ -19727,7 +19727,7 @@
    "valid_from": "2026-12-21",
    "text": "PAMPERS PAMPERS Baby-Dry, Maxi-Pack: CHF 24.99, verfügbar seit 21.12.2026",
    "source": "Aldi",
-   "at": "2027-01-01T00:46+01:00"
+   "at": "2027-01-01T06:36+01:00"
   }
  ]
 }
